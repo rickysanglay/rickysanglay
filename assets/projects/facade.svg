@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="132" viewBox="0 0 960 132" role="img" aria-labelledby="title">
+<title id="title">Hotel Front Desk</title>
+
+<rect width="960" height="132" fill="#0A0A0A"/>
+<path d="M0 0h128l-19 132H0z" fill="#E84A83"/>
+<path d="M131 0H960V6H130zM118 125H960V132H117zM833 15h107v100H833z" fill="#202024"/>
+<text x="22" y="89" fill="#0A0A0A" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="63" font-weight="900" letter-spacing="-2">04</text>
+<text x="151" y="39" fill="#C27B94" font-family="monospace" font-size="21" font-weight="700">PATTERN STUDY / JAVA</text>
+<text x="148" y="95" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="49" font-weight="900" letter-spacing="-2">Hotel Front Desk</text>
+<g transform="translate(850 52) scale(.57 .78)" fill="#E84A83"><rect x="0" y="0" width="3" height="33"/><rect x="6" y="0" width="2" height="33"/><rect x="11" y="0" width="6" height="33"/><rect x="21" y="0" width="2" height="33"/><rect x="27" y="0" width="4" height="33"/><rect x="34" y="0" width="2" height="33"/><rect x="40" y="0" width="6" height="33"/><rect x="50" y="0" width="3" height="33"/><rect x="57" y="0" width="2" height="33"/><rect x="64" y="0" width="6" height="33"/><rect x="76" y="0" width="2" height="33"/><rect x="82" y="0" width="5" height="33"/><rect x="91" y="0" width="3" height="33"/><rect x="98" y="0" width="6" height="33"/><rect x="108" y="0" width="2" height="33"/><rect x="114" y="0" width="4" height="33"/><rect x="123" y="0" width="2" height="33"/></g>
+
+</svg>

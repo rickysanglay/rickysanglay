@@ -1,0 +1,43 @@
+name: Refresh contribution snake
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/snake.yml
+  schedule:
+    - cron: '37 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out the default branch
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: Generate themed SVGs
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/activity/snake-dark.svg?palette=github-dark&color_snake=%23E84A83&color_dots=%23202024,%23713749,%23A44063,%23C27B94,%23F2F0ED
+            assets/activity/snake-light.svg?palette=github-light&color_snake=%23963150&color_dots=%23E4DCE0,%23E9A6BD,%23C27B94,%23E84A83,%23202024
+      - name: Publish updated SVGs
+        run: |
+          git add -- assets/activity/snake-dark.svg assets/activity/snake-light.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+              -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+              commit -m 'Refresh contribution snake'
+          git push origin "HEAD:refs/heads/${GITHUB_REF_NAME}"

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="426" viewBox="0 0 960 426" role="img" aria-labelledby="title">
+<title id="title">Ricky Sanglay / Digital Division / Code. Create. Evolve.</title>
+
+<defs>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#202024"/></pattern>
+</defs>
+<rect width="960" height="426" fill="#0A0A0A"/>
+<path d="M532 0H960V426H685Z" fill="#202024"/>
+<rect x="18" y="17" width="924" height="392" fill="url(#grid)" stroke="#C27B94" stroke-opacity=".42"/>
+<path d="M34 17v392m892-392v392M18 69h924M18 359h924" fill="none" stroke="#C27B94" stroke-opacity=".45"/>
+<text x="52" y="49" fill="#E84A83" font-family="monospace" font-size="21" font-weight="700">RS / DIGITAL DIVISION</text>
+<text x="695" y="49" fill="#F2F0ED" font-family="monospace" font-size="17" font-weight="700">PORTFOLIO / VOL. 01</text>
+<text x="49" y="193" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="129" font-weight="900" letter-spacing="-2">RICKY</text>
+<text x="46" y="301" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="114" font-weight="900" letter-spacing="-2">SANGLAY</text>
+<path d="M53 324h540" stroke="#E84A83" stroke-width="5"/>
+
+<text x="53" y="391" fill="#F2F0ED" font-family="monospace" font-size="24" font-weight="700">CODE. CREATE. EVOLVE.</text>
+<g transform="translate(792 371) scale(1 .7)" fill="#F2F0ED"><rect x="0" y="0" width="3" height="33"/><rect x="6" y="0" width="2" height="33"/><rect x="11" y="0" width="6" height="33"/><rect x="21" y="0" width="2" height="33"/><rect x="27" y="0" width="4" height="33"/><rect x="34" y="0" width="2" height="33"/><rect x="40" y="0" width="6" height="33"/><rect x="50" y="0" width="3" height="33"/><rect x="57" y="0" width="2" height="33"/><rect x="64" y="0" width="6" height="33"/><rect x="76" y="0" width="2" height="33"/><rect x="82" y="0" width="5" height="33"/><rect x="91" y="0" width="3" height="33"/><rect x="98" y="0" width="6" height="33"/><rect x="108" y="0" width="2" height="33"/><rect x="114" y="0" width="4" height="33"/><rect x="123" y="0" width="2" height="33"/></g>
+
+</svg>

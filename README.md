@@ -1,2 +1,62 @@
+<!-- The hero contains the display name and tagline. Keep the alt text in sync with the artwork. -->
+<img src="assets/banners/hero.svg" width="960" alt="Ricky Sanglay — Digital Division · Code. Create. Evolve.">
 
+**Computer Science student · Always learning, always evolving**
 
+## 01 / 自己紹介 · About Me
+
+I’m Ricky, a Computer Science student exploring what I enjoy most about computing. I learn by trying different kinds of projects, working with classmates, and seeing what sparks my curiosity. I’m taking time to explore before choosing a direction.
+
+## 02 / 技術 · Tools I’ve Used
+
+**Languages & web**<br>
+![Java](assets/badges/java.svg) ![JavaScript](assets/badges/javascript.svg) ![HTML and CSS](assets/badges/html-css.svg)
+
+**Backend**<br>
+![Node.js](assets/badges/node.svg) ![Express](assets/badges/express.svg)
+
+**Databases**<br>
+![PostgreSQL](assets/badges/postgresql.svg) ![Supabase](assets/badges/supabase.svg)
+
+**Development tools**<br>
+![Git](assets/badges/git.svg) ![GitHub](assets/badges/github.svg) ![Vercel](assets/badges/vercel.svg)
+
+## 03 / 作品 · Selected Works
+
+[![HOPE ERP — team project](assets/projects/hope.svg)](https://github.com/drichagustin3/Push_n_Pull)
+
+A team-built ERP for HOPE, Inc. that brings customer records, inventory, HR, and sales into a single system.<br>
+**Stack** · Node.js, Express, PostgreSQL, Supabase, HTML, CSS, and JavaScript<br>
+**My contribution** · Developer on the team. I worked on the [sales database update contract](https://github.com/drichagustin3/Push_n_Pull/commit/b131e33cd69051a327232f0485721bd615f4ef03) and [restored the hosted product write contract](https://github.com/drichagustin3/Push_n_Pull/commit/fece48297996a61ecbab74bbfbd5b57552deee52).
+
+[![Coffee Order Decorators — Java pattern study](assets/projects/decorator.svg)](https://github.com/rickysanglay/Lab-SW7-Decorator)
+
+A Java lab that uses the Decorator pattern to add milk or caramel to a coffee order and calculate the combined price.<br>
+**Stack** · Java<br>
+**My contribution** · Implemented and documented the coffee order example in my coursework repository.
+
+[![School Systems Adapter — Java pattern study](assets/projects/adapter.svg)](https://github.com/rickysanglay/AdapterPattern_LS3)
+
+A Java lab that gives attendance, grading, and library services a common interface through adapters.<br>
+**Stack** · Java<br>
+**My contribution** · Implemented the adapters and the admin portal example in my coursework repository.
+
+[![Hotel Front Desk — Java pattern study](assets/projects/facade.svg)](https://github.com/rickysanglay/LabAssignment4_FacadePattern)
+
+A Java lab that uses a front-desk facade to coordinate valet, housekeeping, and luggage cart requests.<br>
+**Stack** · Java<br>
+**My contribution** · Created the facade example and included a UML class diagram in my coursework repository.
+
+## 04 / 進化 · Constant Evolution
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity/snake-light.svg">
+  <img src="assets/activity/snake-light.svg" width="960" alt="Tokyo Pink visualization of Ricky Sanglay’s public GitHub contribution calendar.">
+</picture>
+
+## 05 / 接続 · Establish Connection
+
+Find me on GitHub at [@rickysanglay](https://github.com/rickysanglay).
+
+<img src="assets/banners/footer.svg" width="960" alt="RS · 進化し続ける — Never stop evolving.">
