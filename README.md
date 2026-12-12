@@ -47,13 +47,7 @@ A Java lab that uses a front-desk facade to coordinate valet, housekeeping, and 
 **Stack** · Java<br>
 **My contribution** · Created the facade example and included a UML class diagram in my coursework repository.
 
-## 04 / 活動 · Digital Footprint
-
-**Java** is the primary language across my [public coursework repositories](https://github.com/rickysanglay?tab=repositories).
-
-**28 active days · 6-day longest streak** in the Dec 7, 2025 – Dec 12, 2026 snapshot of my public GitHub calendar. [See current activity on GitHub](https://github.com/rickysanglay#js-contribution-activity).
-
-## 05 / 進化 · Constant Evolution
+## 04 / 進化 · Constant Evolution
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/snake-dark.svg">
@@ -61,7 +55,7 @@ A Java lab that uses a front-desk facade to coordinate valet, housekeeping, and 
   <img src="assets/activity/snake-light.svg" width="960" alt="Tokyo Pink visualization of Ricky Sanglay’s public GitHub contribution calendar.">
 </picture>
 
-## 06 / 接続 · Establish Connection
+## 05 / 接続 · Establish Connection
 
 Find me on GitHub at [@rickysanglay](https://github.com/rickysanglay).
 
