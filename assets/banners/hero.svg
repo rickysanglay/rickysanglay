@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="426" viewBox="0 0 960 426" role="img" aria-labelledby="title">
+<title id="title">Ricky Sanglay / Digital Division / 開発者 / Code. Create. Evolve.</title>
+
+<defs>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#202024"/></pattern>
+  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0A0A0A"/></pattern>
+  <clipPath id="sun"><circle cx="753" cy="214" r="149"/></clipPath>
+</defs>
+<rect width="960" height="426" fill="#0A0A0A"/>
+<path d="M532 0H960V426H685Z" fill="#202024"/>
+<rect x="18" y="17" width="924" height="392" fill="url(#grid)" stroke="#C27B94" stroke-opacity=".42"/>
+<path d="M34 17v392m892-392v392M18 69h924M18 359h924" fill="none" stroke="#C27B94" stroke-opacity=".45"/>
+<circle cx="753" cy="214" r="149" fill="#E84A83"/>
+<g clip-path="url(#sun)">
+  <path d="M599 268h309v98H599z" fill="url(#dots)" opacity=".72"/>
+  <path d="M581 287h344m-344 11h344m-344 19h344m-344 23h344m-344 12h344" stroke="#0A0A0A" stroke-width="4"/>
+  <path d="M755 63v301M604 213h298" stroke="#0A0A0A" stroke-opacity=".42"/>
+</g>
+<path d="M585 214h29m278 0h24M753 55v22m0 276v18" stroke="#C27B94" stroke-width="2"/>
+<path d="M39 91h487l-25 251H39z" fill="#0A0A0A"/>
+<text x="52" y="49" fill="#E84A83" font-family="monospace" font-size="21" font-weight="700">RS / DIGITAL DIVISION</text>
+<text x="695" y="49" fill="#F2F0ED" font-family="monospace" font-size="17" font-weight="700">PORTFOLIO / VOL. 01</text>
+<text x="49" y="193" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="119" font-weight="900" letter-spacing="-2">RICKY</text>
+<text x="46" y="301" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="104" font-weight="900" letter-spacing="-2">SANGLAY</text>
+<path d="M53 324h447" stroke="#E84A83" stroke-width="5"/>
+<g transform="translate(669 113) scale(1.94)" fill="#0A0A0A"><path d="M4 5h24l7 7v13l-7 7h-7l16 21H25L10 33v20H4zm6 6v15h15l4-4v-8l-4-3zM57 5h32l-6 7H59l-8 8h27l6 7-2 10-15 16H34l6-7h24l11-12 1-6H48l-5-6 2-6z" fill-rule="evenodd"/></g>
+<g fill="#0A0A0A" aria-label="開発者"><path d="M542 310V234H450V310ZM242 234V136H343C333 85 306 20 241 -20C265 -36 301 -68 318 -89C403 -31 437 67 447 136H542V-71H648V136H759V234H648V310H742V404H257V310H347V234ZM354 597V542H196V597ZM354 675H196V726H354ZM808 597V539H645V597ZM808 675H645V726H808ZM870 811H531V453H808V51C808 37 803 31 788 31C772 30 722 30 678 32C694 1 710 -54 714 -86C791 -87 842 -84 879 -64C916 -44 926 -11 926 50V811ZM79 811V-90H196V456H466V811Z" transform="translate(687 251) scale(0.043 -0.043)"/><path d="M869 719C841 686 797 645 756 611C740 628 725 646 711 664C752 695 798 733 840 771L749 834C727 806 693 771 660 741C640 776 624 811 610 848L502 818C547 700 607 595 685 510H321C392 583 449 673 485 779L405 815L384 811H121V708H325C307 677 286 646 262 618C235 642 196 671 166 692L91 630C124 605 164 571 189 545C138 501 81 465 23 441C46 419 80 378 96 350C142 372 187 399 229 430V397H314V284H99V174H297C273 107 213 45 74 2C99 -20 135 -66 150 -94C336 -32 402 68 424 174H558V65C558 -47 584 -83 693 -83C715 -83 780 -83 803 -83C891 -83 922 -42 934 90C901 98 852 117 826 137C822 43 817 23 791 23C777 23 726 23 714 23C687 23 683 29 683 66V174H897V284H683V397H773V430C811 400 852 375 897 354C915 386 952 433 980 458C923 480 870 512 823 549C867 580 916 620 957 658ZM433 397H558V284H433Z" transform="translate(730 251) scale(0.043 -0.043)"/><path d="M812 821C781 776 746 733 708 693V742H491V850H372V742H136V638H372V546H50V441H391C276 372 149 316 18 274C41 250 76 201 91 175C143 194 194 215 245 239V-90H365V-61H710V-86H835V361H471C512 386 551 413 589 441H950V546H716C790 613 857 687 915 767ZM491 546V638H654C620 606 584 575 546 546ZM365 107H710V40H365ZM365 198V262H710V198Z" transform="translate(773 251) scale(0.043 -0.043)"/></g>
+<text x="53" y="391" fill="#F2F0ED" font-family="monospace" font-size="24" font-weight="700">CODE. CREATE. EVOLVE.</text>
+<g transform="translate(792 371) scale(1 .7)" fill="#F2F0ED"><rect x="0" y="0" width="3" height="33"/><rect x="6" y="0" width="2" height="33"/><rect x="11" y="0" width="6" height="33"/><rect x="21" y="0" width="2" height="33"/><rect x="27" y="0" width="4" height="33"/><rect x="34" y="0" width="2" height="33"/><rect x="40" y="0" width="6" height="33"/><rect x="50" y="0" width="3" height="33"/><rect x="57" y="0" width="2" height="33"/><rect x="64" y="0" width="6" height="33"/><rect x="76" y="0" width="2" height="33"/><rect x="82" y="0" width="5" height="33"/><rect x="91" y="0" width="3" height="33"/><rect x="98" y="0" width="6" height="33"/><rect x="108" y="0" width="2" height="33"/><rect x="114" y="0" width="4" height="33"/><rect x="123" y="0" width="2" height="33"/></g>
+
+</svg>
