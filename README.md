@@ -1,5 +1,5 @@
 <!-- The hero contains the display name and tagline. Keep the alt text in sync with the artwork. -->
-<img src="assets/banners/hero.svg" width="960" alt="Ricky Sanglay — Digital Division · 学生 (Student) · Code. Create. Evolve.">
+<img src="assets/banners/hero.svg" width="960" alt="Ricky Sanglay — Digital Division · Pink sun over a city skyline · 学生 (Student) · Code. Create. Evolve.">
 
 **Computer Science student · Always learning, always evolving**
 
