@@ -1,42 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="426" viewBox="0 0 960 426" role="img" aria-labelledby="title">
-<title id="title">Ricky Sanglay / Digital Division / 学生 / Code. Create. Evolve.</title>
+<title id="title">Ricky Sanglay / Digital Division / Code. Create. Evolve.</title>
 
 <defs>
   <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="#202024"/></pattern>
-  <pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#0A0A0A"/></pattern>
-  <clipPath id="crossing-panel"><path d="M599 82h311v253l-18 18H570V111z"/></clipPath>
 </defs>
 <rect width="960" height="426" fill="#0A0A0A"/>
 <path d="M532 0H960V426H685Z" fill="#202024"/>
 <rect x="18" y="17" width="924" height="392" fill="url(#grid)" stroke="#C27B94" stroke-opacity=".42"/>
 <path d="M34 17v392m892-392v392M18 69h924M18 359h924" fill="none" stroke="#C27B94" stroke-opacity=".45"/>
-<!-- Overhead crossing, drawn as an editorial print. -->
-<g transform="translate(14 0)">
-<g clip-path="url(#crossing-panel)">
-  <path d="M570 82h340v271H570z" fill="#E84A83"/>
-  <path d="M570 82h340v271H570z" fill="url(#dots)" opacity=".24"/>
-  <g transform="translate(750 214) rotate(-26)">
-    <path d="M-53-240H53v480H-53zM-240-53h480V53h-480z" fill="#202024"/>
-    <path d="M-53-240V-65m106-175v175M-240-53h175m130 0h175M-240 53h175m130 0h175M-53 65v175m106-175v175" stroke="#0A0A0A" stroke-width="5"/>
-    <path d="M-240 0h123m234 0h123M0-240v123m0 234v123" stroke="#C27B94" stroke-width="2" stroke-dasharray="12 11"/>
-    <path d="M-38-81v13m19-13v13M0-81v13m19-13v13m19-13v13M-38 68v13m19-13v13M0 68v13m19-13v13m19-13v13M-81-38h13m-13 19h13m-13 19h13m-13 19h13m-13 19h13M68-38h13m-13 19h13m-13 19h13m-13 19h13m-13 19h13" stroke="#F2F0ED" stroke-width="10"/>
-    <path d="M-44-26l70 70m-52-88 70 70M-44 26l70-70m-52 88 70-70" stroke="#C27B94" stroke-width="2" stroke-dasharray="4 6" opacity=".72"/>
-    <path d="M-102 3l-8 18h16zM104-3l-8-18h16z" fill="#E84A83"/>
-    <path d="M-147-124h67v41h-67zm234 205h64v50H87z" fill="none" stroke="#0A0A0A" stroke-width="2" opacity=".58"/>
-  </g>
-</g>
-<path d="M599 82h311v253l-18 18H570V111z" fill="none" stroke="#C27B94" stroke-width="2"/>
-<path d="M579 360h83m255-277v48" stroke="#E84A83" stroke-width="3"/>
-<path d="M810 275h103v67H810z" fill="#0A0A0A"/>
-<path d="M810 275h103v4H810z" fill="#F2F0ED"/>
-<g fill="#F2F0ED" aria-label="学生"><path d="M439 348V283H54V173H439V42C439 28 434 24 414 24C393 23 318 23 255 26C273 -6 296 -57 304 -90C389 -90 452 -89 500 -72C548 -55 562 -23 562 39V173H949V283H570C652 330 730 395 786 456L711 514L685 508H233V404H574C550 384 523 365 496 348ZM385 816C409 778 434 730 449 691H291L327 708C311 746 271 800 236 840L134 794C158 763 185 724 203 691H67V446H179V585H820V446H938V691H805C833 726 862 766 889 805L759 843C739 797 706 738 673 691H521L570 710C557 751 523 811 491 855Z" transform="translate(825 321) scale(0.037 -0.037)"/><path d="M208 837C173 699 108 562 30 477C60 461 114 425 138 405C171 445 202 495 231 551H439V374H166V258H439V56H51V-61H955V56H565V258H865V374H565V551H904V668H565V850H439V668H284C303 714 319 761 332 809Z" transform="translate(862 321) scale(0.037 -0.037)"/></g>
-</g>
-<path d="M39 91h487l-25 251H39z" fill="#0A0A0A"/>
 <text x="52" y="49" fill="#E84A83" font-family="monospace" font-size="21" font-weight="700">RS / DIGITAL DIVISION</text>
 <text x="695" y="49" fill="#F2F0ED" font-family="monospace" font-size="17" font-weight="700">PORTFOLIO / VOL. 01</text>
-<text x="49" y="193" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="119" font-weight="900" letter-spacing="-2">RICKY</text>
-<text x="46" y="301" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="104" font-weight="900" letter-spacing="-2">SANGLAY</text>
-<path d="M53 324h447" stroke="#E84A83" stroke-width="5"/>
+<text x="49" y="193" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="129" font-weight="900" letter-spacing="-2">RICKY</text>
+<text x="46" y="301" fill="#F2F0ED" font-family="Impact, Arial Black, DejaVu Sans, sans-serif" font-size="114" font-weight="900" letter-spacing="-2">SANGLAY</text>
+<path d="M53 324h540" stroke="#E84A83" stroke-width="5"/>
 
 <text x="53" y="391" fill="#F2F0ED" font-family="monospace" font-size="24" font-weight="700">CODE. CREATE. EVOLVE.</text>
 <g transform="translate(792 371) scale(1 .7)" fill="#F2F0ED"><rect x="0" y="0" width="3" height="33"/><rect x="6" y="0" width="2" height="33"/><rect x="11" y="0" width="6" height="33"/><rect x="21" y="0" width="2" height="33"/><rect x="27" y="0" width="4" height="33"/><rect x="34" y="0" width="2" height="33"/><rect x="40" y="0" width="6" height="33"/><rect x="50" y="0" width="3" height="33"/><rect x="57" y="0" width="2" height="33"/><rect x="64" y="0" width="6" height="33"/><rect x="76" y="0" width="2" height="33"/><rect x="82" y="0" width="5" height="33"/><rect x="91" y="0" width="3" height="33"/><rect x="98" y="0" width="6" height="33"/><rect x="108" y="0" width="2" height="33"/><rect x="114" y="0" width="4" height="33"/><rect x="123" y="0" width="2" height="33"/></g>

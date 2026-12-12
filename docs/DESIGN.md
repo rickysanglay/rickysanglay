@@ -1,6 +1,6 @@
 # Digital Division
 
-The profile takes its cues from Tokyo streetwear lookbooks and industrial signage. The hero pairs an oversized off-white wordmark with a pink overhead street-crossing illustration. Halftone, grid lines, and barcode markings carry through to the project labels and footer. The Japanese lettering in the artwork uses vector outlines from Noto Sans CJK JP.
+The profile takes its cues from Tokyo streetwear lookbooks and industrial signage. The hero uses an oversized off-white wordmark on a graphite grid with a pink rule. Halftone, grid lines, and barcode markings carry through to the project labels and footer. The Japanese lettering in the artwork uses vector outlines from Noto Sans CJK JP.
 
 ## Visual system
 
