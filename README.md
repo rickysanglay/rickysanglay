@@ -1,16 +1,13 @@
 <!-- The hero contains the display name and tagline. Keep the alt text in sync with the artwork. -->
-<img src="assets/banners/hero.svg" width="960" alt="Ricky Sanglay — Digital Division · 開発者 (Developer) · Code. Create. Evolve.">
+<img src="assets/banners/hero.svg" width="960" alt="Ricky Sanglay — Digital Division · 学生 (Student) · Code. Create. Evolve.">
 
-**Computer Science student · Software developer**<br>
-Backend & database enthusiast · Always learning, always evolving
+**Computer Science student · Always learning, always evolving**
 
-## 01 / 自己紹介 · The Developer
+## 01 / 自己紹介 · About Me
 
-I’m Ricky, a Computer Science student interested in software engineering, backend development, database design, and the decisions that make a full-stack application reliable. I like tracing a feature from the interface to the database and learning where a clearer design can make it easier to maintain.
+I’m Ricky, a Computer Science student exploring what I enjoy most about computing. I learn by trying different kinds of projects, working with classmates, and seeing what sparks my curiosity. I’m taking time to explore before choosing a direction.
 
-*Building systems. Engineering solutions. Constantly evolving.*
-
-## 02 / 技術 · The Arsenal
+## 02 / 技術 · Tools I’ve Used
 
 **Languages & web**<br>
 ![Java](assets/badges/java.svg) ![JavaScript](assets/badges/javascript.svg) ![HTML and CSS](assets/badges/html-css.svg)
