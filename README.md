@@ -47,7 +47,12 @@ A Java lab that uses a front-desk facade to coordinate valet, housekeeping, and 
 **Stack** · Java<br>
 **My contribution** · Created the facade example and included a UML class diagram in my coursework repository.
 
-## 04 / 進化 · Constant Evolution
+## 04 / 課外活動 · Extracurricular Activities
+
+- **Technical Committee Member**, Central Student Council · 2022–2024
+- **Assistant Secretary**, Association of Computer Science Student · 2023–2025
+
+## 05 / 進化 · Constant Evolution
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity/snake-dark.svg">
@@ -55,7 +60,7 @@ A Java lab that uses a front-desk facade to coordinate valet, housekeeping, and 
   <img src="assets/activity/snake-light.svg" width="960" alt="Tokyo Pink visualization of Ricky Sanglay’s public GitHub contribution calendar.">
 </picture>
 
-## 05 / 接続 · Establish Connection
+## 06 / 接続 · Establish Connection
 
 Find me on GitHub at [@rickysanglay](https://github.com/rickysanglay).
 
